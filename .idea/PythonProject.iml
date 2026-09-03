@@ -6,5 +6,8 @@
     </content>
     <orderEntry type="jdk" jdkName="Python 3.14 (PythonProject)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name=".idea" />
+    <orderEntry type="module" module-name="atividades" />
+    <orderEntry type="module" module-name="aulas" />
   </component>
 </module>
