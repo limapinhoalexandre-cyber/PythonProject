@@ -1,0 +1,14 @@
+# Questão 1
+
+valor_total_conta = int(input("Digite o valor total da conta"))
+quantidade_pessoas = int(input("Digite a quantidade de pessoas"))
+
+
+valor_por_pessoa = valor_total_conta / quantidade_pessoas
+
+
+print("O valor total foi de R$" , valor_total_conta, "Cada pessoa deve pagar o valor de R$" , valor_por_pessoa)
+
+
+
+
