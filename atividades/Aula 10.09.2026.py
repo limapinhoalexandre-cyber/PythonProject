@@ -1,0 +1,1 @@
+#Crie uma lista que ela armazene um número x de funcionários. Usando o while, adicione quantos funcionários quiser. Com o for, você irá imprimir duas listas
